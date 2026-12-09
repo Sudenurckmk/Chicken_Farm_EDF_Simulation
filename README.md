@@ -1,6 +1,8 @@
-# Chicken Farm EDF Simulation (Scenario 1)
+# Chicken Farm EDF Simulation 
 
 A multi-threaded Java simulation modeling a chicken farm with **10 chickens** and **3 feeders** over **90 seconds** (1-second simulation steps) using **Earliest Deadline First (EDF)** scheduling with preemption.
+
+![Arayuz](screenshot.png)
 
 ## Overview
 - **Entities & Resources:** 10 chickens competing for 3 shared feeders.
